@@ -1,7 +1,7 @@
 {
   "name": "cnvs",
   "displayName": "cnvs.app",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Create, read and edit live cnvs.app whiteboards and kanban boards that people see in their browsers at the same time.",
   "author": {
     "name": "cnvs.app",

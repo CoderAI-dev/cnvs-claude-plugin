@@ -108,9 +108,9 @@ read. Live values: https://cnvs.app/quotas.json.
 
 ## Safety and privacy
 
-- Anyone with the link can open an unlocked board. Treat a private board's
-  link as a password, and do not put secrets, credentials or personal data on
-  a board unless the user chose cnvs.app for that content.
+- Anyone with the link can open an unlocked board. Share a private board's
+  link only with the people meant to see it, and keep confidential or
+  personal data off a board unless the user chose cnvs.app for that content.
 - A board can be locked so that writes, or reads and writes, need an access
   key. A locked board returns error `-32001` with `board_locked`. Ask the user
   to unlock it or work in the browser; do not guess keys or reuse one board's
