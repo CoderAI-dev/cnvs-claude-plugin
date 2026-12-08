@@ -1,0 +1,16 @@
+{
+  "name": "cnvs",
+  "description": "cnvs.app plugin for Claude: live whiteboards and kanban boards.",
+  "owner": {
+    "name": "cnvs.app",
+    "email": "support@coderai.dev"
+  },
+  "plugins": [
+    {
+      "name": "cnvs",
+      "source": "./",
+      "description": "Create, read and edit live cnvs.app whiteboards and kanban boards that people see in their browsers at the same time.",
+      "category": "productivity"
+    }
+  ]
+}

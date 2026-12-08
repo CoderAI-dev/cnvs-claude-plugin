@@ -1,0 +1,28 @@
+{
+  "name": "cnvs",
+  "displayName": "cnvs.app",
+  "version": "1.0.0",
+  "description": "Create, read and edit live cnvs.app whiteboards and kanban boards that people see in their browsers at the same time.",
+  "author": {
+    "name": "cnvs.app",
+    "email": "support@coderai.dev",
+    "url": "https://cnvs.app/"
+  },
+  "homepage": "https://cnvs.app/developers/",
+  "repository": "https://github.com/CoderAI-dev/cnvs-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "whiteboard",
+    "canvas",
+    "kanban",
+    "diagrams",
+    "collaboration",
+    "mcp"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://cnvs.app/docs/mcp/",
+  "supportUrl": "https://cnvs.app/support/",
+  "privacyPolicyUrl": "https://cnvs.app/privacy/",
+  "termsOfServiceUrl": "https://cnvs.app/terms/",
+  "mcpServers": "./.mcp.json"
+}
